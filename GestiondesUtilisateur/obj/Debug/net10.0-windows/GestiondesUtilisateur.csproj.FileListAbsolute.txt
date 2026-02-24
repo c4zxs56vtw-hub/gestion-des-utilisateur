@@ -1,0 +1,8 @@
+C:\Users\GENIUS ELECTRONICS\source\repos\GestiondesUtilisateur\GestiondesUtilisateur\obj\Debug\net10.0-windows\GestiondesUtilisateur.csproj.AssemblyReference.cache
+C:\Users\GENIUS ELECTRONICS\source\repos\GestiondesUtilisateur\GestiondesUtilisateur\obj\Debug\net10.0-windows\GestiondesUtilisateur.Form1.resources
+C:\Users\GENIUS ELECTRONICS\source\repos\GestiondesUtilisateur\GestiondesUtilisateur\obj\Debug\net10.0-windows\GestiondesUtilisateur.FrmLogincs.resources
+C:\Users\GENIUS ELECTRONICS\source\repos\GestiondesUtilisateur\GestiondesUtilisateur\obj\Debug\net10.0-windows\GestiondesUtilisateur.csproj.GenerateResource.cache
+C:\Users\GENIUS ELECTRONICS\source\repos\GestiondesUtilisateur\GestiondesUtilisateur\obj\Debug\net10.0-windows\GestiondesUtilisateur.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GENIUS ELECTRONICS\source\repos\GestiondesUtilisateur\GestiondesUtilisateur\obj\Debug\net10.0-windows\GestiondesUtilisateur.AssemblyInfoInputs.cache
+C:\Users\GENIUS ELECTRONICS\source\repos\GestiondesUtilisateur\GestiondesUtilisateur\obj\Debug\net10.0-windows\GestiondesUtilisateur.AssemblyInfo.cs
+C:\Users\GENIUS ELECTRONICS\source\repos\GestiondesUtilisateur\GestiondesUtilisateur\obj\Debug\net10.0-windows\GestiondesUtilisateur.csproj.CoreCompileInputs.cache
